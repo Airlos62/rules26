@@ -1,0 +1,5 @@
+# Personal proxy rules
+# DOMAIN-SUFFIX,example.com
+# DOMAIN,api.example.net
+# DOMAIN-SUFFIX,portal.example.org
+DOMAIN-SUFFIX,itch.io
